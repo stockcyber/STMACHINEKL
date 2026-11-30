@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="STMACHINEKL" width="520">
+  <img src="MACHINESTLKN.png" alt="STMACHINEKL" width="520">
 </p>
 
 # STMACHINEKL
