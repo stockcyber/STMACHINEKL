@@ -4,6 +4,8 @@
 
 # STMACHINEKL
 
+> **Status:** em desenvolvimento. O código ainda será publicado neste repositório.
+
 Uma IA **local**, escrita em Python e **treinada do zero**, que roda no seu próprio computador, só na CPU, e aprende com o que você mandar ela ler: documentação da internet, seus códigos, textos e imagens. Ela tem uma página única, minimalista, com visual de vidro.
 
 > **Leia antes:** isto é um projeto de estudo. Os modelos são pequenos e a IA **não é um chatbot como o ChatGPT**. Veja a seção [Limitações](#limitações).
@@ -78,7 +80,6 @@ server.py        servidor (FastAPI), modelo de texto, crawler, treino, históric
 imagem.py        modelo de imagens (difusão), treino, geração e edição
 static/
   index.html     a página (HTML, CSS e JavaScript em um arquivo só)
-docs/banner.png  banner do projeto
 ```
 
 Arquivos criados ao rodar (não vão para o Git): `modelo.pt` e `imagem.pt` (os cérebros), `memoria.db` (o que ela leu, seus chats e imagens aprendidas), `config.json`, `dados/` e `imagens/`.
@@ -116,4 +117,4 @@ As decisões, os testes e o treino dos modelos são dos autores.
 
 ## Licença
 
-Ainda não definida. Adicione um arquivo `LICENSE` antes de aceitar contribuições.
+Veja o arquivo [LICENSE](LICENSE).
