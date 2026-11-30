@@ -106,7 +106,7 @@ Arquivos criados ao rodar (não vão para o Git): `modelo.pt` e `imagem.pt` (os 
 
 ## Créditos
 
-Projeto feito por **[seu nome]** e **[nome do amigo]**.
+Projeto feito por **Stockcyber**
 
 Feito com ajuda de IA:
 
